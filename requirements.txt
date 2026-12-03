@@ -1,3 +1,4 @@
 pytubefix==10.3.8
 requests
 beautifulsoup4
+python-dotenv
