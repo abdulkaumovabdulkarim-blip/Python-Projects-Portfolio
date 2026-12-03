@@ -1,0 +1,7 @@
+Hello {name},
+
+This is a friendly reminder that your report is due on {due_date}.
+Please find the document attached to this email.
+
+Best regards,
+The Team
